@@ -33,4 +33,4 @@ This interactive Excel dashboard provides a comprehensive overview of hospital d
 
 ## 🔗 Connect
 
-If you find this helpful or want to collaborate, feel free to connect with me on [LinkedIn](https://www.linkedin.com).
+If you find this helpful or want to collaborate, feel free to connect with me on linkedin.com/in/vijaydataanalyst 
